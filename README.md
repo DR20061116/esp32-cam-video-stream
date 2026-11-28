@@ -93,9 +93,9 @@ Two ready-to-flash ESP32-CAM Arduino sketches: a Blinker mobile-app remote camer
 
 ## 致谢
 
-- `CameraWebServer` 基于 Espressif 官方示例修改。
-- `Blinker_ESP32_CAM` 基于 Blinker 官方示例修改。
+- `CameraWebServer` 基于 Espressif 官方示例修改，该部分为 **Apache-2.0**，许可证见 [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt)。
+- `Blinker_ESP32_CAM` 基于 Blinker 官方示例修改（Blinker 库为 MIT）。
 
 ## License
 
-MIT License，版权归 段睿（DR20061116）所有；上游示例与库保留其原始许可。
+本仓库自有代码与修改采用 MIT License，版权归 段睿（DR20061116）所有；`CameraWebServer` 派生部分保留 Apache-2.0，详见 [NOTICE.md](NOTICE.md)。
