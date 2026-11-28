@@ -1,4 +1,4 @@
-# ESP32-CAM 网页实时视频监控（Blinker + CameraWebServer）
+# 📷 ESP32-CAM 网页实时视频监控（Blinker + CameraWebServer）
 
 **ESP32-CAM Web Video Stream (Blinker + CameraWebServer)**
 
